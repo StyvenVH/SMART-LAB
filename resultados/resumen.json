@@ -1,0 +1,10 @@
+{
+  "computadoras": 10,
+  "estudiantes": 17,
+  "minutos": 1,
+  "inmediatos": 10,
+  "espera_inicial": 7,
+  "ocupacion_inicial_pct": 100.0,
+  "espera_promedio_min": 0.41,
+  "tiempo_total_min": 2
+}
