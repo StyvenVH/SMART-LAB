@@ -1,4 +1,4 @@
-# SMART LAB V5.0 | Proyecto TUM
+# SMART LAB | Proyecto TUM
 Sistema individual de diseño paramétrico y simulación de un laboratorio informático.
 Autor: Styven Velásquez.
 
